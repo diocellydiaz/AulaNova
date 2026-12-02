@@ -1,5 +1,5 @@
 
-# 🎓 EduNexa AI - Backend
+# 🎓 AulaNova - Backend
 
 ![Java](https://img.shields.io/badge/Java-21-orange)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.5-green)
@@ -12,7 +12,7 @@
 
 ## 📖 Descripción del proyecto
 
-EduNexa AI es una plataforma educativa multiplataforma
+AulaNova es una plataforma educativa multiplataforma
 diseñada para facilitar la gestión de aulas virtuales,
 fortalecer el aprendizaje de los estudiantes y optimizar
 los procesos académicos de los docentes mediante el uso
@@ -76,7 +76,7 @@ seguridad y calidad de software.
 
 ## 🌐 Arquitectura multiplataforma
 
-EduNexa AI está diseñado para funcionar en tres
+AulaNova está diseñado para funcionar en tres
 entornos integrados mediante una API REST centralizada.
 
 | Plataforma | Tecnología |
@@ -187,7 +187,7 @@ edunexa-backend/
 
 ## 🤖 Inteligencia artificial
 
-EduNexa AI contempla la integración de inteligencia
+AulaNova contempla la integración de inteligencia
 artificial como herramienta de acompañamiento educativo.
 
 ### Asistente para estudiantes
@@ -510,7 +510,7 @@ de ejecutar las pruebas y herramientas de análisis.
 
 ## 📚 Normas de calidad de software
 
-El desarrollo de EduNexa AI contempla la aplicación
+El desarrollo de AulaNova contempla la aplicación
 de lineamientos de las siguientes normas:
 
 ### ISO 9001
@@ -693,7 +693,7 @@ de Ingeniería de Sistemas.
 - Programa: Ingeniería de Sistemas.
 - Asignatura: Calidad de Software.
 - Proyecto: ACA.
-- Nombre: EduNexa AI.
+- Nombre: AulaNova.
 - Año: 2026.
 - Versión objetivo: 1.0.0.
 
@@ -715,7 +715,7 @@ equipo de desarrollo antes de su publicación.
 
 ---
 
-### EduNexa AI
+### AulaNova
 
 Conectamos la educación de hoy con la inteligencia
 del mañana.
